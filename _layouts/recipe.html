@@ -2,7 +2,8 @@
 layout: default
 ---
 
-<div class="grid grid-cols-1 md:grid-cols-2 w-full" itemscope itemtype="http://schema.org/Recipe">
+{% comment %}Structured data is in _includes/recipe-jsonld.html (schema.org JSON-LD), not microdata.{% endcomment %}
+<div class="grid grid-cols-1 md:grid-cols-2 w-full">
   
 
   <div class="image bg-red-500 relative aspect-video md:aspect-auto md:h-full">
@@ -38,23 +39,19 @@ layout: default
   <header class="recipe-header flex flex-col gap-6 md:pt-16">
     <h1 class="recipe-title font-gelica text-primary text-left text-5xl lg:text-7xl font-bold" itemprop="name">{{ page.title }}</h1>
 
-    <div class="tags flex gap-2">
+    <div class="tags flex flex-wrap gap-2">
       {% for tag in page.tags %}
-        <a href="{{ site.baseurl }}/search?tag={{ tag }}" class="tag py-1 px-3 bg-red-200 rounded-lg text-red-900 hover:scale-110 hover:rotate-2 transition hover:bg-primary hover:text-white">
+        <a href="{{ site.baseurl }}/search?tag={{ tag | strip | url_encode }}" class="tag py-1 px-3 bg-red-200 rounded-lg text-red-900 hover:scale-110 hover:rotate-2 transition hover:bg-primary hover:text-white">
           {{ tag | strip }}
         </a>
       {% endfor %}
     </div>
 
-    <div class="text-left text-lg leading-loose [&>*]:mb-6 [&_a]:underline [&_a]:decoration-[3px] [&_a]:decoration-primary [&_a]:underline-offset-2" itemprop="description">{{page.content}}</div>
+    {% include recipe-facts.html %}
+
+    <div class="text-left text-lg leading-loose [&>*]:mb-6 [&_a]:underline [&_a]:decoration-[3px] [&_a]:decoration-primary [&_a]:underline-offset-2">{{page.content}}</div>
 
   </header>
-
-  {% if page.nutrition %}
-  <div class="nutrition">
-      {% include nutritional-information.html %}
-  </div>
-  {% endif %}
 
   <!-- call up recipe and directions -->
   <div class="">
@@ -62,37 +59,28 @@ layout: default
     <div class="">
       <!-- check if it's a component-based recipe -->
       {% if page.components %}
-      <h4 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].components }}</h4>
+      <h2 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].components }}</h2>
       <ul class="flex flex-col gap-2 mb-8">
-        <!-- list components that make up recipe -->
         {% for component in page.components %}
-        <li class="flex items-start gap-3">{{ component | markdownify }}</li>
+        {% assign c = site.components | where: "slug", component | first %}{% unless c %}{% assign c = site.components | where: "title", component | first %}{% endunless %}
+        <li class="flex items-start gap-3 text-lg"><a href="#component-{{ c.slug | default: component | slugify }}" class="underline decoration-primary decoration-2 underline-offset-2">{{ c.title | default: component }}</a></li>
         {% endfor %}
       </ul>
       {% endif %}
 
       {% if page.ingredients %}
       <h2 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].ingredients }}</h2>
-      <ul itemprop="ingredients" class="flex flex-col gap-2 mb-8">
-        <!-- list ingredients that make up recipe -->
-        {% for ingredient in page.ingredients %}
-        <li itemprop="recipeIngredient" class="flex items-start gap-3 text-lg leading-loose">{{ ingredient | markdownify }}</li>
-        {% endfor %}
+      <ul class="flex flex-col gap-2 mb-8">
+        {% include list-items.html items=page.ingredients class="flex items-start gap-3 text-lg leading-loose" %}
       </ul>
       {% endif %}
 
     </div>
 
-    <div class="sm-col sm-col-6 lg-col-6">
+    <div>
       <h2 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].directions }}</h2>
-      <ul itemprop="recipeInstructions" class="flex flex-col gap-3 mb-8">
-        {% for direction in page.directions %}
-        {% assign lead = direction | slice: 0, 3 %}{% if lead == '## ' %}
-        <li class="recipe-section uppercase text-primary font-semibold [&:not(:first-child)]:mt-4">{{ direction | remove_first: '## ' }}</li>
-        {% else %}
-        <li class="flex gap-3 items-start text-lg leading-loose">{{ direction | markdownify }}</li>
-        {% endif %}
-        {% endfor %}
+      <ul class="flex flex-col gap-3 mb-8">
+        {% include list-items.html items=page.directions class="flex gap-3 items-start text-lg leading-loose" %}
       </ul>
     </div>
 
@@ -106,16 +94,15 @@ layout: default
     &darr; {{ site.translation[site.language].component_based }} &darr;
   </div>
 
-  <div class="clearfix mxn2">
+  <div class="flex flex-col">
   {% for component in page.components %}
-    <div class="sm-col sm-col-4 px2">
-    {% for recipe in site.components %}
-    {% if recipe.title == component %}
-      <h4 class="font-gelica text-3xl mb-8 mt-16">{{recipe.title}}</h4>
+    {% assign recipe = site.components | where: "slug", component | first %}{% unless recipe %}{% assign recipe = site.components | where: "title", component | first %}{% endunless %}
+    <div id="component-{{ recipe.slug | default: component | slugify }}" class="scroll-mt-8">
+    {% if recipe %}
+      <h3 class="font-gelica text-3xl mb-8 mt-16">{{recipe.title}}</h3>
 
       {% for image in recipe.image %}
-      <div class="image ratio bg-cover relative mb-8" style="background-image:url({{site.baseurl}}/images/{{ image }});">
-        <img class="hide" itemprop="photo" src="{{site.baseurl}}/images/{{ image }}" />
+      <div class="relative mb-8 aspect-video rounded-xl bg-cover bg-center" style="background-image:url({{site.baseurl}}/images/{{ image }});">
         {% if recipe.imagecredit %}
           {% for imagecredit in recipe.imagecredit %}
             <a href="{{ imagecredit }}" class="absolute bottom-3 right-3 p-3 bg-white bg-opacity-50 rounded-lg">
@@ -128,25 +115,17 @@ layout: default
       {% endfor %}
 
       <h2 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].ingredients }}</h2>
-        <ul class="ingredients flex flex-col gap-3 mb-8" itemprop="ingredients">
-        {% for item in recipe.ingredients %}
-        <li itemprop="ingredient" class="flex gap-3 items-start">{{ item | markdownify }}</li>
-        {% endfor %}
+      <ul class="ingredients flex flex-col gap-3 mb-8">
+        {% include list-items.html items=recipe.ingredients class="flex gap-3 items-start text-lg leading-loose" %}
       </ul>
 
       <h2 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].directions }}</h2>
-        <ul itemprop="instructions" class="flex flex-col gap-3 mb-8">
-        {% for item in recipe.directions %}
-        {% assign lead = item | slice: 0, 3 %}{% if lead == '## ' %}
-        <li class="recipe-section uppercase text-primary font-semibold [&:not(:first-child)]:mt-4">{{ item | remove_first: '## ' }}</li>
-        {% else %}
-        <li class="flex gap-3 items-start">{{ item | markdownify }}</li>
-        {% endif %}
-        {% endfor %}
+      <ul class="flex flex-col gap-3 mb-8">
+        {% include list-items.html items=recipe.directions class="flex gap-3 items-start text-lg leading-loose" %}
       </ul>
-
+    {% else %}
+      <p class="mt-16 text-red-700">Missing component: {{ component }}</p>
     {% endif %}
-    {% endfor %}
     </div>
   {% endfor %}
   </div>
@@ -154,9 +133,7 @@ layout: default
   {% endif %}
 <!-- end components -->
 
-  {% for category in page.categories %}
-    <p class="clearfix">{{ site.translation[site.language].category }}: <span itemprop="recipeCategory">{{ category }}</span></p>
-  {% endfor %}
+  {% include nutritional-information.html %}
 
   </article>
 

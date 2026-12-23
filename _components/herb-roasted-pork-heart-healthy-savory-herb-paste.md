@@ -1,7 +1,7 @@
 ---
 layout: component
 title: "Savory Herb Paste"
-tags: roast, pork, herb, crust, heart-healthy
+tags: [roast, pork, herb, crust, heart-healthy]
 
 ingredients:
 - 1/3 cup fresh parsley

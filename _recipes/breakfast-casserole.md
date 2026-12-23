@@ -1,13 +1,23 @@
 ---
-
 layout: recipe
 title: "Breakfast Casserole"
+date: 2026-12-23
 image: breakfast-casserole.jpg
 imagecredit: https://www.thecookingguy.com/recipes/the-perfect-holiday-breakfast-casserole
-tags: breakfast, casserole, holiday, make-ahead, sausage, eggs, tater-tots
-
+source:
+  name: Sam The Cooking Guy
+  url: https://www.thecookingguy.com/recipes/the-perfect-holiday-breakfast-casserole
+tags: [breakfast, casserole, holiday, make-ahead, sausage, eggs, tater-tots]
+categories: [Breakfast]
+cuisine: American
+yield: 10-12 servings
+prepTime: 60
+cookTime: 55
+restTime: 480
+restLabel: Chill
 nutrition:
-  servingSize: 12
+  servingSize: 1/12 of the casserole
+  estimated: true
   calories: 675
   fatContent: 47
   saturatedFatContent: 18
@@ -58,9 +68,7 @@ directions:
 
 ---
 
-A doubled, make-ahead 9x13 breakfast casserole loaded with black pepper sausage gravy, soft-scrambled eggs, sautéed poblanos and red bell peppers, sharp cheddar, Pepper Jack, and a crispy garlic-Parmesan tater tot crust. Serves 10-12.
-
-Adapted from [Sam The Cooking Guy](https://www.thecookingguy.com/recipes/the-perfect-holiday-breakfast-casserole).
+A doubled, make-ahead 9x13 breakfast casserole loaded with black pepper sausage gravy, soft-scrambled eggs, sautéed poblanos and red bell peppers, sharp cheddar, Pepper Jack, and a crispy garlic-Parmesan tater tot crust.
 
 ### Notes
 * **Overnight tots option:** Waiting until morning to dump the frozen tots on top keeps them crispiest, but if you want zero-touch morning prep, let the base cool completely, add the tots and garlic-Parmesan dusting the night before, and broil for 1-2 minutes at the end of baking to bring back the crunch.

@@ -3,7 +3,7 @@
 layout: recipe
 title: Shrimp and Okra Stew
 image: shrimp-and-okra-stew.png
-tags: stew
+tags: [stew]
 
 components:
 - Ham Hock Broth

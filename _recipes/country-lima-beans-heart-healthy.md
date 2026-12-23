@@ -2,7 +2,7 @@
 layout: recipe
 title: Country Lima Beans - Heart Healthy
 image: country-lima-beans.webp
-tags: beans, side, heart-healthy, vegan
+tags: [beans, side, heart-healthy, vegan]
 
 nutrition:
   servingSize: 1 bowl

@@ -1,7 +1,7 @@
 ---
 layout: component
 title: "Citrus & Vinegar Marinade"
-tags: marinade, pork, herbs, heart-healthy
+tags: [marinade, pork, herbs, heart-healthy]
 
 ingredients:
 - 2 qt water

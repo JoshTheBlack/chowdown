@@ -1,0 +1,46 @@
+{% comment %}
+  schema.org Recipe as JSON-LD, for phones, search engines and recipe apps.
+  Ingredients and steps of components are included; section headings are left out.
+{% endcomment %}
+{%- assign ing = "" | split: "" -%}
+{%- assign steps = "" | split: "" -%}
+{%- assign lists = "" | split: "" -%}
+{%- for component in page.components -%}
+  {%- assign c = site.components | where: "slug", component | first -%}{%- unless c -%}{%- assign c = site.components | where: "title", component | first -%}{%- endunless -%}
+  {%- if c.ingredients -%}{%- assign ing = ing | concat: c.ingredients -%}{%- endif -%}{%- if c.directions -%}{%- assign steps = steps | concat: c.directions -%}{%- endif -%}
+{%- endfor -%}
+{%- if page.ingredients -%}{%- assign ing = ing | concat: page.ingredients -%}{%- endif -%}
+{%- if page.directions -%}{%- assign steps = steps | concat: page.directions -%}{%- endif -%}
+{%- assign ing_clean = "" | split: "" -%}
+{%- for i in ing -%}{%- assign s = i | append: "" -%}{%- assign l = s | slice: 0, 2 -%}{%- unless l == "# " or l == "##" -%}{%- assign ing_clean = ing_clean | push: s -%}{%- endunless -%}{%- endfor -%}
+{%- assign prep = page.prepTime | plus: 0 -%}{%- assign cook = page.cookTime | plus: 0 -%}{%- assign rest = page.restTime | plus: 0 -%}
+{%- if page.totalTime -%}{%- assign total = page.totalTime | plus: 0 -%}{%- else -%}{%- assign total = prep | plus: cook | plus: rest -%}{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": {{ page.title | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  {% if page.image %}"image": {{ page.image | prepend: "/images/" | absolute_url | jsonify }},{% endif %}
+  "description": {{ page.content | strip_html | normalize_whitespace | strip | truncate: 300 | jsonify }},
+  {% if page.date %}"datePublished": {{ page.date | date: "%Y-%m-%d" | jsonify }},{% endif %}
+  {% if page.yield %}"recipeYield": {{ page.yield | jsonify }},{% endif %}
+  {% if prep > 0 %}"prepTime": "{% include duration.html minutes=prep iso=true %}",{% endif %}
+  {% if cook > 0 %}"cookTime": "{% include duration.html minutes=cook iso=true %}",{% endif %}
+  {% if total > 0 %}"totalTime": "{% include duration.html minutes=total iso=true %}",{% endif %}
+  {% if page.categories.size > 0 %}"recipeCategory": {{ page.categories | jsonify }},{% endif %}
+  {% if page.cuisine %}"recipeCuisine": {{ page.cuisine | jsonify }},{% endif %}
+  {%- assign kw = page.tags -%}{%- if page.diet -%}{%- assign kw = kw | concat: page.diet -%}{%- endif -%}
+  {% if kw.size > 0 %}"keywords": {{ kw | join: ", " | jsonify }},{% endif %}
+  {% if page.source.url %}"isBasedOn": {{ page.source.url | jsonify }},{% endif %}
+  {% if page.nutrition %}"nutrition": {
+    "@type": "NutritionInformation"
+    {%- for item in site.data.nutrients -%}{%- assign key = item[0] -%}{%- assign v = page.nutrition[key] -%}{%- if v != nil -%},
+    {{ key | jsonify }}: {{ v | append: " " | append: item[1].unit | strip | jsonify }}{%- endif -%}{%- endfor %}
+  },{% endif %}
+  "recipeIngredient": [{% for i in ing_clean %}{{ i | markdownify | strip_html | strip | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "recipeInstructions": [{% assign first = true %}{% for d in steps %}{% assign s = d | append: "" %}{% assign l = s | slice: 0, 2 %}{% unless l == "# " or l == "##" %}{% unless first %}, {% endunless %}{% assign first = false %}
+    {"@type": "HowToStep", "text": {{ s | markdownify | strip_html | strip | jsonify }}}{% endunless %}{% endfor %}
+  ]
+}
+</script>

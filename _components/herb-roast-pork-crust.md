@@ -2,7 +2,7 @@
 
 layout: component
 title: "Crust"
-tags: roast, pork, herbs, crust
+tags: [roast, pork, herbs, crust]
 
 ingredients:
 - 1 slice white bread

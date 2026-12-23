@@ -2,7 +2,7 @@
 
 layout: component
 title: "Vegetable Skewer Marinade"
-tags: vegetables, grilled, skewers, marinade
+tags: [vegetables, grilled, skewers, marinade]
 
 ingredients:
 - 1 Medium Onion

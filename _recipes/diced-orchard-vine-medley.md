@@ -2,7 +2,7 @@
 layout: recipe
 title: Diced Orchard & Vine Medley
 image: diced-orchard-vine-medley.webp
-tags: side, fruit, salad, heart-healthy
+tags: [side, fruit, salad, heart-healthy]
 
 nutrition:
   servingSize: 1/6 of recipe
@@ -29,7 +29,7 @@ directions:
 - In a large serving bowl, combine the diced apples, halved grapes, fresh blueberries, and fresh blackberries.
 - Cut the orange and lime in half, then squeeze their fresh juice directly over the bowl of fruit.
 - Gently toss the fruit medley until every piece is evenly coated in the fresh citrus juice.
-- Cover the bowl and refrigerate for at least 30 minutes before serving. 
+- Cover the bowl and refrigerate for at least 30 minutes before serving.
 - Serve ice-cold.
 
 ---

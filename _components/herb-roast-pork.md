@@ -2,7 +2,7 @@
 
 layout: component
 title: "Herb Crusted Roast Pork"
-tags: herbs, pork, roast, crust
+tags: [herbs, pork, roast, crust]
 
 ingredients:
 - brined pork

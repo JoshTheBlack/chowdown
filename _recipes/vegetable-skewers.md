@@ -3,7 +3,7 @@
 layout: recipe
 title: "Vegetable Skewers"
 image: vegetable-skewers.webp
-tags: vegetables, grilled, skewers
+tags: [vegetables, grilled, skewers]
 
 components:
 - Vegetable Skewer Marinade

@@ -2,7 +2,7 @@
 
 layout: component
 title: "Paste"
-tags: roast, pork, herb, crust
+tags: [roast, pork, herb, crust]
 
 ingredients:
 - 1/3 cup parsley

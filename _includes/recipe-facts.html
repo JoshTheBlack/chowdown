@@ -1,0 +1,29 @@
+{% comment %}
+  Yield, times, and course/cuisine/diet chips, plus the source line.
+  Times are minutes. totalTime is optional: it defaults to prep + cook + rest.
+{% endcomment %}
+{% assign t = site.translation[site.language] %}
+{% assign prep = page.prepTime | plus: 0 %}{% assign cook = page.cookTime | plus: 0 %}{% assign rest = page.restTime | plus: 0 %}
+{% if page.totalTime %}{% assign total = page.totalTime | plus: 0 %}{% else %}{% assign total = prep | plus: cook | plus: rest %}{% endif %}
+
+{% if page.yield or total > 0 %}
+<dl class="recipe-facts flex flex-wrap gap-x-8 gap-y-3">
+  {% if page.yield %}<div><dt class="text-xs uppercase tracking-wide text-orange-900/70">{{ t.yield }}</dt><dd class="font-semibold">{{ page.yield }}</dd></div>{% endif %}
+  {% if prep > 0 %}<div><dt class="text-xs uppercase tracking-wide text-orange-900/70">{{ t.prep }}</dt><dd class="font-semibold">{% include duration.html minutes=prep %}</dd></div>{% endif %}
+  {% if cook > 0 %}<div><dt class="text-xs uppercase tracking-wide text-orange-900/70">{{ t.cook }}</dt><dd class="font-semibold">{% include duration.html minutes=cook %}</dd></div>{% endif %}
+  {% if rest > 0 %}<div><dt class="text-xs uppercase tracking-wide text-orange-900/70">{{ page.restLabel | default: t.rest }}</dt><dd class="font-semibold">{% include duration.html minutes=rest %}</dd></div>{% endif %}
+  {% if total > 0 %}<div><dt class="text-xs uppercase tracking-wide text-orange-900/70">{{ t.total }}</dt><dd class="font-semibold">{% include duration.html minutes=total %}</dd></div>{% endif %}
+</dl>
+{% endif %}
+
+{% if page.categories.size > 0 or page.cuisine.size > 0 or page.diet.size > 0 %}
+<div class="flex flex-wrap gap-2">
+  {% for c in page.categories %}<a href="{{ site.baseurl }}/search?tag={{ c | url_encode }}" class="py-1 px-3 rounded-lg bg-orange-950 text-orange-50 hover:bg-primary transition">{{ c }}</a>{% endfor %}
+  {% for c in page.cuisine %}<a href="{{ site.baseurl }}/search?tag={{ c | url_encode }}" class="py-1 px-3 rounded-lg bg-amber-200 text-amber-950 hover:bg-primary hover:text-white transition">{{ c }}</a>{% endfor %}
+  {% for c in page.diet %}<a href="{{ site.baseurl }}/search?tag={{ c | url_encode }}" class="py-1 px-3 rounded-lg bg-green-200 text-green-950 hover:bg-primary hover:text-white transition">{{ c }}</a>{% endfor %}
+</div>
+{% endif %}
+
+{% if page.source.url %}
+<p class="text-base">{{ t.source }}: <a href="{{ page.source.url }}" class="underline decoration-[3px] decoration-primary underline-offset-2" rel="noopener">{{ page.source.name | default: page.source.url }}</a></p>
+{% endif %}

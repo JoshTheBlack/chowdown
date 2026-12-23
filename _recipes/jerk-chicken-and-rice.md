@@ -3,7 +3,7 @@
 layout: recipe
 title: "Jerk Chicken & Rice"
 image: jerk-chicken-and-rice.png
-tags: caribbean, chicken, one-pan, jerk, rice
+tags: [caribbean, chicken, one-pan, jerk, rice]
 
 components:
 - Jerk Wet Marinade

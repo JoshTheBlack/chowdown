@@ -2,7 +2,7 @@
 
 layout: component
 title: "Jerk Chicken and Rice"
-tags: one-pan, chicken, caribbean, jerk, spicy
+tags: [one-pan, chicken, caribbean, jerk, spicy]
 
 ingredients:
 - 4 skin on, bone-in chicken thighs

@@ -3,9 +3,9 @@
 layout: recipe
 title: BBQ Chicken Skewers
 image: bbq-chicken-skewers.png
-tags: bbq, chicken, skewers, grill
+tags: [bbq, chicken, skewers, grill]
 
-ingredients: 
+ingredients:
 - 2 lbs Chicken Breast
 - 6 slices thick bacon
 - 1.5 cups [bbq sauce](https://recipes.joshtheblack.com/recipes/bbq-sauce.html)
@@ -17,7 +17,7 @@ ingredients:
 - 1/2 tablespoon garlic powder
 - 1 teaspoon each Kosher salt & fresh ground pepper
 
-directions: 
+directions:
 - Chop chicken and bacon into skewer sized pieces
 - Thread alternating pieces of chicken and bacon on to skewers
 - Combine all sauce ingredients in a large bowl and mix well to combine and set aside

@@ -2,7 +2,7 @@
 
 layout: component
 title: "Garlic Butter"
-tags: bread
+tags: [bread]
 
 ingredients:
 - one egg

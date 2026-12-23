@@ -1,7 +1,7 @@
 ---
 layout: component
 title: "Herb Crusted Roast Pork Heart Healthy"
-tags: herbs, pork, roast, crust, heart-healthy
+tags: [herbs, pork, roast, crust, heart-healthy]
 
 ingredients:
 - marinated pork

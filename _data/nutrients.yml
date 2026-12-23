@@ -1,61 +1,66 @@
-# See https://schema.org/NutritionInformation
+# Nutrients shown on a recipe, in nutrition-label order. See https://schema.org/NutritionInformation
+# Values are per serving; servingSize says what one serving is ("1/12 of the casserole", "1 cup").
+#   required: every recipe must give it (the approval service checks this)
+#   sub: shown indented under the line above it
 servingSize:
   name: serving size
   type: Text
-  description: The serving size, in terms of the number of volume or mass.
-  unit:
+  required: true
 calories:
   name: calories
   type: Energy
-  description: The number of calories.
   unit: kcal
-carbohydrateContent:
-  name: carbs
-  type: Mass
-  description: The number of grams of carbohydrates.
-  unit: g
-cholesterolContent:
-  name: cholesterol
-  type: Mass
-  description: The number of milligrams of cholesterol.
-  unit: g
+  required: true
 fatContent:
-  name: fat
+  name: total fat
   type: Mass
-  description: The number of grams of fat.
   unit: g
-fiberContent:
-  name: fiber
-  type: Mass
-  description: The number of grams of fiber.
-  unit: g
-proteinContent:
-  name: protein
-  type: Mass
-  description: The number of grams of protein.
-  unit: g
+  required: true
 saturatedFatContent:
-  name: saturates
+  name: saturated fat
   type: Mass
-  description: The number of grams of saturated fat.
   unit: g
-sodiumContent:
-  name: sodium
-  type: Mass
-  description: The number of milligrams of sodium.
-  unit: mg
-sugarContent:
-  name: sugar
-  type: Mass
-  description: The number of grams of sugar.
-  unit: g
+  sub: true
+  required: true
 transFatContent:
   name: trans fat
   type: Mass
-  description: The number of grams of trans fat.
   unit: g
+  sub: true
 unsaturatedFatContent:
   name: unsaturated fat
   type: Mass
-  description: The number of grams of unsaturated fat.
   unit: g
+  sub: true
+cholesterolContent:
+  name: cholesterol
+  type: Mass
+  unit: mg
+  required: true
+sodiumContent:
+  name: sodium
+  type: Mass
+  unit: mg
+  required: true
+carbohydrateContent:
+  name: total carbs
+  type: Mass
+  unit: g
+  required: true
+fiberContent:
+  name: fiber
+  type: Mass
+  unit: g
+  sub: true
+  required: true
+sugarContent:
+  name: sugars
+  type: Mass
+  unit: g
+  sub: true
+  required: true
+proteinContent:
+  name: protein
+  type: Mass
+  unit: g
+  required: true

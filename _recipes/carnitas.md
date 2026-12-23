@@ -3,14 +3,14 @@
 layout: recipe
 title: "No-Waste Tacos de Carnitas With Salsa Verde"
 image: no-waste-carnitas.jpg
-tags: main, carnitas, pork
+tags: [main, carnitas, pork]
 
-components: 
+components:
 - Carnitas
 - Salsa Verde
 - Carnitas Tacos
 
-directions: 
+directions:
 - Cook carnitas up to several days ahead.
 - Prepare salsa verde
 - Brown carnitas and build tacos

@@ -2,7 +2,7 @@
 
 layout: component
 title: "Brine"
-tags: brine, pork, herbs
+tags: [brine, pork, herbs]
 
 ingredients:
 - 1/2 cup salt

@@ -2,9 +2,10 @@
 
 layout: component
 title: "Vegetable Skewers"
-tags: vegetables, grilled, skewers
+tags: [vegetables, grilled, skewers]
 
-ingredients:- Zucchini
+ingredients:
+- Zucchini
 - Red Bell Pepper
 - Green Bell Pepper
 - Red Onion

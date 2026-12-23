@@ -3,7 +3,7 @@
 layout: recipe
 title: Coca-Cola Chicken
 image: coca-cola-chicken.jpg
-tags: chicken, main
+tags: [chicken, main]
 
 ingredients:
 - Chicken Thighs (Bone in, skin on)

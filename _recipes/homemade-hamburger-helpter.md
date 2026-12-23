@@ -3,9 +3,9 @@
 layout: recipe
 title: Homemade Hamburger Helper
 image: hamburger-helper.jpg
-tags: main, one-pot
+tags: [main, one-pot]
 
-ingredients: 
+ingredients:
 - 2 tablespoons extra-virgin olive oil
 - 1 large Yellow Onion
 - 3 medium carrots
@@ -23,7 +23,7 @@ ingredients:
 - 1 1/2 cup grated sharp cheddar cheese
 - 1/4 cup chopped chives (divided)
 
-directions: 
+directions:
 - Heat a Dutch oven or a large, deep 12-inch skillet with a sturdy bottom over medium-low heat. Add the oil onion, carrot, salt, and pepper. Let cook until the onion turns brown and soft, about 10 minutes (don't shortcut this step; it builds a lot of flavor).
 - Add the garlic and let cook just until fragrant, about 30 seconds.
 - Increase heat to medium-high and add the ground beef. With the back of a large spoon or a sturdy spatula, break the meat into small pieces. Continue to brown, stirring periodically, until the meat is browned and cooked through, about 6 minutes.

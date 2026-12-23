@@ -3,9 +3,9 @@
 layout: recipe
 title: Brown Butter Chocolate Chip Cookies
 image: chocolate-chip-cookies.jpg
-tags: dessert, cookies, chocolate, brown butter
+tags: [dessert, cookies, chocolate, brown-butter]
 
-ingredients: 
+ingredients:
 - 1 cup (226g) unsalted Butter
 - 85g white sugar
 - 255g brown sugar
@@ -15,7 +15,7 @@ ingredients:
 - 3/4 tsp cinnamon
 - 2 cups chocolate chips (Ghirardelli 60% Cacao)
 
-directions: 
+directions:
 - Brown unsalted butter in a small frying pan over medium heat
 - Chill the butter until hardened
 - Preheat oven to 350 degrees

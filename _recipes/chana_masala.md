@@ -3,9 +3,9 @@
 layout: recipe
 title: Chana Masala
 image: chana_masala.jpg
-tags: stews, indian, main courses, vegetarian
+tags: [stews, indian, main-courses, vegetarian]
 
-ingredients: 
+ingredients:
 - 1 small Red Onion
 - 10 sprigs Fresh Cilantro
 - 1.5 inch Fresh Ginger
@@ -22,7 +22,7 @@ ingredients:
 - 0.5 teaspoon Salt
 - Limes
 
-directions: 
+directions:
 - Chop thre-quarters of onion coarse; reserve remaining quarter for garnish.
 - Cut cilantro stems into 1-inch lengths.
 - Process chopped onion, cilantro stems, ginger, garlic, and half of serranos in food processor until finely chopped, scraping down sides of bowl as necessary, about 20 seconds. Set mixture aside to free up processor.
@@ -31,7 +31,7 @@ directions:
 - Preheat saucepan and oil over medium high heat.
 - Add onion mixture and cook, stirring frequently, until fully softened and beginning to stick to saucepan. 5-7 minutes.
 - Add chile powder, cumin, tumeric, and fennel seeds and cook stirring constantly, until fragrant.  About 1 minute.
-- Stir in chickpeas and their liquid and processed tomatoes.  Bring to a boil.  
+- Stir in chickpeas and their liquid and processed tomatoes.  Bring to a boil.
 - Adjust heat to maintain a simmer, then cover and simmer for 15 minutes.
 - Stir garam masala and salt into chickpea mixture and continue to cook uncovered and stirring occasionally until chickpeas are softened and sauce is thickened.  8-12 minutes.
 - Season with salt to taste.

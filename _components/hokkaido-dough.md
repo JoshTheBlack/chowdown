@@ -2,7 +2,7 @@
 
 layout: component
 title: "Dough"
-tags: bread, dough
+tags: [bread, dough]
 
 ingredients:
 - 2.5 cups (320g) bread flour
@@ -14,7 +14,7 @@ ingredients:
 - 1 whole egg, room temperature
 
 directions:
-- Activate yeast by adding it to 1/2 cup whole milk that is heated to appropriate temperature. 
+- Activate yeast by adding it to 1/2 cup whole milk that is heated to appropriate temperature.
 - Let stand for 10 minutes until foam starts to form.
 - Add 2.5 Cups (320g) bread flour to mixer. Whisk in 3/4 tsp (3g) fine seasalt and 1/4 cup (56g) granulated white sugar. Whisk together until incorporated. Place on stand mixer with dough hook attachment and turn it on for a minute or two.
 - Turn off mixer and add Tangzhong, activated yeast/milk, and 1 room temperature egg. Start mixer at low speed and scrape sides of bowl intermittently until dough just starts to come together. Increase to medium low.

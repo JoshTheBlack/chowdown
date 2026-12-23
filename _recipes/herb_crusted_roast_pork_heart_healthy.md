@@ -2,7 +2,7 @@
 layout: recipe
 title: Herb-Crusted Pork Roast - Heart Healthy
 image: herb_crusted_pork_roast.jpg
-tags: pork, main courses, roasts, heart-healthy
+tags: [pork, main-courses, roasts, heart-healthy]
 
 nutrition:
   servingSize: 1/6 of recipe
@@ -15,13 +15,13 @@ nutrition:
   sodiumContent: 140
   cholesterolContent: 77
 
-components: 
+components:
 - Citrus & Vinegar Marinade
 - Low-Sodium Crust
 - Savory Herb Paste
 - Herb Crusted Roast Pork Heart Healthy
 
-directions: 
+directions:
 - Marinate the pork at least 2 hours ahead of time in the fridge.
 - Make the low-sodium crust and set aside.
 - Make the savory herb paste and set aside.

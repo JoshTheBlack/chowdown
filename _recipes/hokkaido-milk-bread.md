@@ -3,14 +3,14 @@
 layout: recipe
 title: Hokkaido Milk Bread
 image: hokkaido-milk-bread.webp
-tags: pork, main courses, roasts
+tags: [pork, main-courses, roasts]
 
-components: 
+components:
 - Tangzhong
 - Dough
 - Garlic Butter
 
-directions: 
+directions:
 - Prepare Tangzhong
 - Proof yeast
 - Form dough

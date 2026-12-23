@@ -3,15 +3,15 @@
 layout: recipe
 title: Herb-Crusted Pork Roast
 image: herb_crusted_pork_roast.jpg
-tags: pork, main courses, roasts
+tags: [pork, main-courses, roasts]
 
-components: 
+components:
 - Brine
 - Crust
 - Paste
 - Herb Crusted Roast Pork
 
-directions: 
+directions:
 - Brine the pork at least an hour ahead of time. Longer if able.
 - Make the crust and set aside
 - Make the paste and set aside

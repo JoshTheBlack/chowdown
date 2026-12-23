@@ -3,7 +3,7 @@
 layout: recipe
 title: Gochujang Chicken Egg-noodle Bake
 image: gochujang-chicken-noodle-bake.webp
-tags: chicken, main
+tags: [chicken, main]
 
 ingredients:
 - 1 tablespoon finely minced fresh ginger
@@ -37,8 +37,8 @@ directions:
 - Rinse marinade bowl with 1 1/4 cup chicken broth and pour into the bottom of dish, without rinsing marinade off chicken
 - Top with a few tablespoons of green onions.
 - Bake in the preheated oven until chicken is no longer pink at the center and juices run clear, 30 to 35 minutes. An instant-read thermometer inserted near the center should read 165 degrees F (74 degrees C)
-- Remove chicken to a plate. Toss noodles and veggies in pan until evenly combined. 
-- Add the remaining 1/4 cup rice vinegar and 2 tablespoons sesame oil; toss one last time. Taste for seasoning. 
+- Remove chicken to a plate. Toss noodles and veggies in pan until evenly combined.
+- Add the remaining 1/4 cup rice vinegar and 2 tablespoons sesame oil; toss one last time. Taste for seasoning.
 - Serve chicken over noodles; sprinkle with sesame seeds and more green onions
 
 ---

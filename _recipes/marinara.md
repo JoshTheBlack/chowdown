@@ -3,9 +3,9 @@
 layout: recipe
 title: "Marinara Sauce"
 image: marinara.png
-tags: sauces
+tags: [sauces]
 
-ingredients: 
+ingredients:
 - 1 small Yellow Onion
 - 3 clove Garlic
 - 1 can San Marzano Whole Tomatos
@@ -16,7 +16,7 @@ ingredients:
 - 1 tablespoons Sugar
 - oil
 
-directions: 
+directions:
 - Soften onions in oil.
 - Add garlic and cook until fragrant, about 1 to 2 minutes.
 - Break up and squeeze in whole tomatoes and juice from can.

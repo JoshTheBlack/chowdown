@@ -2,7 +2,7 @@
 
 layout: component
 title: "Jerk Wet Marinade"
-tags: marinade, vegetables, spicy
+tags: [marinade, vegetables, spicy]
 
 ingredients:
 - 1 bunch green onions, white & light green parts cut into 1-inch pieces

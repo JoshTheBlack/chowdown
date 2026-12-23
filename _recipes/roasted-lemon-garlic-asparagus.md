@@ -2,7 +2,7 @@
 layout: recipe
 title: Roasted Lemon-Garlic Asparagus
 image: roasted-lemon-garlic-asparagus.webp
-tags: side, vegetables, heart-healthy
+tags: [side, vegetables, heart-healthy]
 
 nutrition:
   servingSize: 1/6 of recipe

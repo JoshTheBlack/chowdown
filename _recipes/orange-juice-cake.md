@@ -3,9 +3,9 @@
 layout: recipe
 title: Orange Juice Cake
 image: orange-juice-cake.webp
-tags: cake, orange, dessert
+tags: [cake, orange, dessert]
 
-ingredients: 
+ingredients:
 - 1 box yellow cake mix
 - 3/4 cup oil
 - 4 eggs
@@ -15,7 +15,7 @@ ingredients:
 - 1 cup powdered sugar
 - 4 tbsp orange juice
 
-directions: 
+directions:
 - Combine yellow cake mix, 3/4 cup oil, 4 eggs, 1 cup orange juice, small box of instant vanilla pudding, and 1/2 box of orange jello.
 - Mix in to a batter.
 - Put in a Bundt pan and bake at 325 for 1 hour.

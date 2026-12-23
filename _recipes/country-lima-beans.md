@@ -3,17 +3,17 @@
 layout: recipe
 title: Country Lima Beans
 image: country-lima-beans.webp
-tags: beans, side
+tags: [beans, side]
 
 ingredients:
-- 1	lbs	dried lima beans	
-- 1	teaspoon	salt	
-- 1⁄2	teaspoon	freshly ground black pepper	
-- 3	slices	Bacon	
-- 1	cup	chopped onion	
-- 1	cup	Carrot	
-- 2	cups	water	
-- 2	tablespoons	butter
+- 1 lbs dried lima beans
+- 1 teaspoon salt
+- 1⁄2 teaspoon freshly ground black pepper
+- 3 slices Bacon
+- 1 cup chopped onion
+- 1 cup Carrot
+- 2 cups water
+- 2 tablespoons butter
 
 directions:
 - Sort and wash beans
@@ -23,7 +23,7 @@ directions:
 - Preheat oven to 300F
 - Drain beans and return to pan
 - Stir in salt and pepper
-- Cook bacon slices in a large nonstick skillet over medium heat until crisp. 
+- Cook bacon slices in a large nonstick skillet over medium heat until crisp.
 - Remove bacon from pan and set bacon aside.
 - Add onion and carrot to drippings in pan
 - Saute 5 minutes or until golden.

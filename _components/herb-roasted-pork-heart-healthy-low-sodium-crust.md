@@ -1,7 +1,7 @@
 ---
 layout: component
 title: "Low-Sodium Crust"
-tags: roast, pork, herbs, crust, heart-healthy
+tags: [roast, pork, herbs, crust, heart-healthy]
 
 ingredients:
 - 1 slice low-sodium or salt-free white bread

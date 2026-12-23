@@ -1,22 +1,31 @@
-{% if page.nutrition %}
-<!-- nutritional information -->
-<h4 class="blue mt0 mb2 xs-center">Nutritional Information
-{% if page.nutrition['servingSize'] != nil %}
-({{ page.nutrition['servingSize'] }})
-{% endif %}</h4>
-<div class="flex flex-wrap" itemprop="nutrition" itemscope itemtype="http://schema.org/NutritionInformation">
-{% assign nutrients = page.nutrition %}
-{% for nutrient in nutrients  %}
-  {% if nutrient.first == 'servingSize' %}{% continue %}{% endif %}
-  {% assign itemprop = nutrient.first %}
-  {% assign name = site.data.nutrients[itemprop].name %}
-  {% assign value = nutrient.last %}
-  {% assign unit = site.data.nutrients[itemprop].unit %}
-  <div  class="rounded center border border-1 border-gray sm-col sm-col-2 lg-col-1 mr1 mb1">
-    <h5 class="bg-gray white m0 p1 capitalize">{{ name  }}</h5>
-    <p itemprop="{{ itemprop }}">{{ value }}{{ unit }}</p>
+{% comment %} Nutrition panel, per serving, in label order from _data/nutrients.yml. {% endcomment %}
+{% assign n = include.nutrition | default: page.nutrition %}
+{% if n %}
+{% assign t = site.translation[site.language] %}
+<section class="nutrition-panel rounded-2xl bg-white/70 ring-1 ring-orange-200 p-5 md:p-6">
+  <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-3">
+    <h2 class="uppercase text-primary font-semibold">{{ t.nutrition }}</h2>
+    <p class="text-sm text-orange-900/70">
+      {% if n.servingSize %}{{ t.per_serving }}: {{ n.servingSize }}{% endif %}
+      {% if n.estimated %}<span class="ml-2 rounded-md bg-orange-100 px-2 py-0.5 text-xs uppercase tracking-wide" title="{{ t.estimated_note }}">{{ t.estimated }}</span>{% endif %}
+    </p>
   </div>
-  {% endfor %}
-</div>
-<!-- end nutritional information -->
+  {% if n.calories %}
+  <div class="flex items-baseline gap-2 border-b-4 border-orange-950 pb-2 mb-1">
+    <span class="font-gelica text-4xl font-bold tabular-nums">{{ n.calories }}</span>
+    <span class="text-sm uppercase tracking-wide">{{ site.data.nutrients.calories.name }}</span>
+  </div>
+  {% endif %}
+  <dl class="sm:columns-2 sm:gap-x-8 [&>div]:break-inside-avoid">
+    {% for item in site.data.nutrients %}
+      {% assign key = item[0] %}{% assign meta = item[1] %}
+      {% if key == 'servingSize' or key == 'calories' %}{% continue %}{% endif %}
+      {% if n[key] == nil %}{% continue %}{% endif %}
+      <div class="flex justify-between gap-4 border-b border-orange-200/70 py-1.5{% if meta.sub %} pl-4 text-orange-900/80{% else %} font-medium{% endif %}">
+        <dt class="capitalize">{{ meta.name }}</dt>
+        <dd class="tabular-nums font-semibold">{{ n[key] }}{{ meta.unit }}</dd>
+      </div>
+    {% endfor %}
+  </dl>
+</section>
 {% endif %}

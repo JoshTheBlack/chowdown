@@ -2,7 +2,7 @@
 
 layout: component
 title: "Tangzhong"
-tags: bread
+tags: [bread]
 
 ingredients:
 - 2 tbsp (26g) Bread Flour

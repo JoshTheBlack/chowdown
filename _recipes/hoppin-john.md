@@ -3,27 +3,27 @@
 layout: recipe
 title: Southern Black Eyed Peas
 image: southern-black-eyed-peas.jpg
-tags: southern, black eyed peas, spicy, andouille, collards, new years
+tags: [southern, black-eyed-peas, spicy, andouille, collards, new-years]
 
-ingredients: 
-- 1	pound dry black-eyed peas
-- 4	slices	Bacon	
-- 2	packs	andouille sausage	
-- 1	large	Onion	
-- 4	Stalks	Celery	
-- 3	cloves	Garlic	
-- 4	pcs	Jalapenos	
-- 2	teaspoons	Fresh Thyme	
-- 1	bay	leaf	
-- 2	teaspoons	Creole seasoning	
-- 8	cups	chicken broth	
-- 2	cups	Collard Greens	
-- Salt	
+ingredients:
+- 1 pound dry black-eyed peas
+- 4 slices Bacon
+- 2 packs andouille sausage
+- 1 large Onion
+- 4 Stalks Celery
+- 3 cloves Garlic
+- 4 pcs Jalapenos
+- 2 teaspoons Fresh Thyme
+- 1 bay leaf
+- 2 teaspoons Creole seasoning
+- 8 cups chicken broth
+- 2 cups Collard Greens
+- Salt
 - Pepper
 
-directions: 
-- Rinse dry black-eyed pea beans, pick through, and discard any foreign objects. 
-- Add beans to a large pot and cover with 3-4 inches of cold water. 
+directions:
+- Rinse dry black-eyed pea beans, pick through, and discard any foreign objects.
+- Add beans to a large pot and cover with 3-4 inches of cold water.
 - Let sit for 2-3 hours (or overnight).
 - In a large, heavy sauté pan, saute chopped bacon until brown and crispy (4-5 minutes). Remove and set aside. Working in batches, add andouille and brown for 2-3 minutes per side. Set aside with bacon.
 - Throw in the onions, celery, garlic, jalapenos, thyme, and bay leaf, and saute for 3-5 minutes until the onions are wilted and aromatic.

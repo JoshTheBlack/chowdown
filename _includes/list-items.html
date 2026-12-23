@@ -1,0 +1,8 @@
+{% comment %}
+  Ingredient or direction list items. An entry starting with "# " or "## " is a
+  section heading ("# For the sauce"): no checkbox, not part of the recipe data.
+  include.items: the list; include.class: classes for normal items; include.itemprop: optional.
+{% endcomment %}{% for item in include.items %}{% assign s = item | append: "" %}{% assign l2 = s | slice: 0, 2 %}{% assign l3 = s | slice: 0, 3 %}{% assign head = false %}{% if l3 == '## ' %}{% assign head = s | remove_first: '## ' %}{% elsif l2 == '# ' %}{% assign head = s | remove_first: '# ' %}{% endif %}
+{% if head %}<li class="recipe-section uppercase text-primary font-semibold tracking-wide [&:not(:first-child)]:mt-4">{{ head | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+{% else %}<li class="{{ include.class }}"{% if include.itemprop %} itemprop="{{ include.itemprop }}"{% endif %}>{{ s | markdownify }}</li>
+{% endif %}{% endfor %}

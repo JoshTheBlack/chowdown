@@ -1,9 +1,9 @@
 ---
 layout: component
 title: Shrimp and Okra Stew
-tags: stew
+tags: [stew]
 
-ingredients: 
+ingredients:
 - Oil
 - 12 ounces andouille sausage
 - 1 pounds okra
@@ -18,7 +18,7 @@ ingredients:
 - 1 pound shrimp
 - cooked white rice
 
-directions: 
+directions:
 - Heat oil in pot over medium-high heat until shimmering.
 - Add sausage and cook until lightly browned on both sides, about 5 minutes.
 - Add okra, tomatoes (and their juice), beans, minced garlic, salt, pepper, granulated garlic, onion powder, paprika, 8 cups broth, and ham.

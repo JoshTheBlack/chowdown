@@ -3,9 +3,9 @@
 layout: recipe
 title: Red Beans and Rice
 image: red-beans-and-rice.jpg
-tags: cajun, beans, rice, spicy
+tags: [cajun, beans, rice, spicy]
 
-ingredients: 
+ingredients:
 - 1 lb dry small red beans
 - 1 cup basmati rice
 - 1 tablespoon neutral oil
@@ -26,7 +26,7 @@ ingredients:
 - Kosher salt and freshly ground black pepper, to taste
 - 2 tablespoons chopped fresh parsley leaves
 
-directions: 
+directions:
 - The night before, sort through beans.  Discard any particulate and soak beans in cold water overnight. (You can add salt to the soak to help the beans rehydrate and prevent them from splitting during cooking.)
 - Drain and rinse beans.
 - Cover with a few inches of water, season with salt, and set on high heat until boiling.
@@ -37,7 +37,7 @@ directions:
 - Add diced onion, bell peppers, and celery to pot.  Stir vigorously, scraping bottom of pan.  Moisture from the vegetables will help release the fond left by the andouille.   Cook until tender and onion is wilted and translucent.
 - Stir in tomato paste, garlic and Cajun seasoning until fragrant, about 1 minute.
 - Add chicken stock, hot sauce, bay leaf and sausage; season with salt and pepper to taste.  Adjust Cajun seasoning to taste.
-- Drain softened beans separate half into a bowl to be mashed thoroughly.  
+- Drain softened beans separate half into a bowl to be mashed thoroughly.
 - Add mashed, and unmashed beans to the pot with the stock.
 - Bring to a boil; cover, reduce heat and simmer for 15 minutes. Uncover; continue to simmer until reduced, an additional 15 minutes.
 - Serve immediately, topped with rice and garnished with parsley, if desired.
