@@ -1,14 +1,33 @@
 ---
-
 layout: recipe
 title: Southern Black Eyed Peas
+date: 2026-06-03
 image: southern-black-eyed-peas.jpg
 tags: [southern, black-eyed-peas, spicy, andouille, collards, new-years]
+categories: [Main]
+cuisine: Southern
+yield: 8 servings
+prepTime: 20
+restTime: 180
+restLabel: Soak
+cookTime: 60
+nutrition:
+  servingSize: 1/8 of the pot
+  estimated: true
+  calories: 525
+  fatContent: 25
+  saturatedFatContent: 9
+  cholesterolContent: 61
+  sodiumContent: 2170
+  carbohydrateContent: 37
+  fiberContent: 7
+  sugarContent: 4.8
+  proteinContent: 29
 
 ingredients:
 - 1 pound dry black-eyed peas
 - 4 slices Bacon
-- 2 packs andouille sausage
+- 2 packs andouille sausage, sliced
 - 1 large Onion
 - 4 Stalks Celery
 - 3 cloves Garlic

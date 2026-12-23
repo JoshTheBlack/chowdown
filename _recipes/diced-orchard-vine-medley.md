@@ -1,27 +1,37 @@
 ---
 layout: recipe
 title: Diced Orchard & Vine Medley
+date: 2026-06-03
 image: diced-orchard-vine-medley.webp
 tags: [side, fruit, salad, heart-healthy]
+categories: [Side]
+diet: [Vegetarian, Vegan]
+yield: 6 servings
+prepTime: 15
+cookTime: 0
+restTime: 30
+restLabel: Chill
 
 nutrition:
   servingSize: 1/6 of recipe
+  estimated: true
   calories: 75
-  proteinContent: 1
-  carbohydrateContent: 19
-  fiberContent: 3.5
   fatContent: 0
   saturatedFatContent: 0
-  sodiumContent: 2
   cholesterolContent: 0
+  sodiumContent: 2
+  carbohydrateContent: 19
+  fiberContent: 3.5
+  sugarContent: 15
+  proteinContent: 1
 
 ingredients:
-- 2    large    crisp sweet apples (Honeycrisp, Fuji, or Gala)
-- 1.5    cups    red seedless grapes
-- 1    cup    fresh blueberries
-- 1    cup    fresh blackberries
-- 1    medium    fresh orange
-- 1/2    whole    fresh lime
+- 2 large crisp sweet apples (Honeycrisp, Fuji, or Gala)
+- 1.5 cups red seedless grapes
+- 1 cup fresh blueberries
+- 1 cup fresh blackberries
+- 1 medium fresh orange
+- 1/2 whole fresh lime
 
 directions:
 - Core and finely dice the sweet apples.

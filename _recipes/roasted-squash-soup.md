@@ -1,9 +1,26 @@
 ---
-
 layout: recipe
 title: Roasted Squash Soup
+date: 2026-06-03
 image: squash-soup.jpg
-tags: [soup, squash]
+tags: [soup, squash, one-pot, fall]
+categories: [Soup]
+cuisine: American
+yield: 8 servings
+prepTime: 20
+cookTime: 90
+nutrition:
+  servingSize: 1/8 of the pot (about 1 1/2 cups)
+  estimated: true
+  calories: 230
+  fatContent: 10.5
+  saturatedFatContent: 1.5
+  cholesterolContent: 0
+  sodiumContent: 900
+  carbohydrateContent: 32
+  fiberContent: 5.4
+  sugarContent: 17
+  proteinContent: 3.4
 
 ingredients:
 - 3.5-4.5 pounds kabocha, butternut or kuri squash, skin on and quartered, seeds, pulp and hard stems discarded

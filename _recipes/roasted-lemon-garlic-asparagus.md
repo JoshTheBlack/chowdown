@@ -1,27 +1,35 @@
 ---
 layout: recipe
 title: Roasted Lemon-Garlic Asparagus
+date: 2026-06-03
 image: roasted-lemon-garlic-asparagus.webp
 tags: [side, vegetables, heart-healthy]
+categories: [Side]
+diet: [Vegetarian, Vegan]
+yield: 6 servings
+prepTime: 5
+cookTime: 15
 
 nutrition:
   servingSize: 1/6 of recipe
+  estimated: true
   calories: 45
-  proteinContent: 2
-  carbohydrateContent: 4
-  fiberContent: 2
   fatContent: 2.5
   saturatedFatContent: 0.3
-  sodiumContent: 100
   cholesterolContent: 0
+  sodiumContent: 100
+  carbohydrateContent: 4
+  fiberContent: 2
+  sugarContent: 2
+  proteinContent: 2
 
 ingredients:
-- 1.5    lbs    fresh asparagus spears
-- 1    tablespoon    extra virgin olive oil
-- 3    cloves    garlic, finely minced
-- 1/4    teaspoon    kosher salt
-- 1/2    teaspoon    freshly cracked black pepper
-- 1    whole    fresh lemon
+- 1.5 lbs fresh asparagus spears
+- 1 tablespoon extra virgin olive oil
+- 3 cloves garlic, finely minced
+- 1/4 teaspoon kosher salt
+- 1/2 teaspoon freshly cracked black pepper
+- 1 whole fresh lemon
 
 directions:
 - Preheat oven to 425F.

@@ -1,9 +1,26 @@
 ---
-
 layout: recipe
 title: Homemade Hamburger Helper
+date: 2026-06-03
 image: hamburger-helper.jpg
-tags: [main, one-pot]
+tags: [ground-beef, pasta, one-pot, cheese]
+categories: [Main]
+cuisine: American
+yield: 6 servings
+prepTime: 15
+cookTime: 30
+nutrition:
+  servingSize: 1/6 of the recipe
+  estimated: true
+  calories: 440
+  fatContent: 20
+  saturatedFatContent: 8
+  cholesterolContent: 77
+  sodiumContent: 670
+  carbohydrateContent: 35
+  fiberContent: 5
+  sugarContent: 3.7
+  proteinContent: 31
 
 ingredients:
 - 2 tablespoons extra-virgin olive oil
@@ -24,7 +41,7 @@ ingredients:
 - 1/4 cup chopped chives (divided)
 
 directions:
-- Heat a Dutch oven or a large, deep 12-inch skillet with a sturdy bottom over medium-low heat. Add the oil onion, carrot, salt, and pepper. Let cook until the onion turns brown and soft, about 10 minutes (don't shortcut this step; it builds a lot of flavor).
+- Heat a Dutch oven or a large, deep 12-inch skillet with a sturdy bottom over medium-low heat. Add the oil, onion, carrot, salt, and pepper. Let cook until the onion turns brown and soft, about 10 minutes (don't shortcut this step; it builds a lot of flavor).
 - Add the garlic and let cook just until fragrant, about 30 seconds.
 - Increase heat to medium-high and add the ground beef. With the back of a large spoon or a sturdy spatula, break the meat into small pieces. Continue to brown, stirring periodically, until the meat is browned and cooked through, about 6 minutes.
 - Remove pan from the heat and carefully drain off any excess fat, leaving just a little bit in the pan to keep the meat moist (if you are using meat that is 93% lean, you likely will not need to drain it).

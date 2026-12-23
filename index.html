@@ -3,14 +3,13 @@ layout: default
 ---
 
   <div class="content w-full md:w-4/5 h-full overflow-scroll">
-      
+
       <div class="recipes mb-24 py-8">
           <h2 class="text-red-950 md:text-primary uppercase font-semibold mb-2 px-6">Most Recent</h2>
 
-          <div class="flex overflow-scroll md:overflow-visible snap-x md:grid px-6 md:h-full md:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 mb-6">
-            <!-- First 3 Recipes -->
-            {% assign first_recipes = site.recipes | sort: "date", "last" | reverse %}
-            {% for post in first_recipes limit:3 %}
+          <div class="flex overflow-scroll md:overflow-visible snap-x md:grid px-6 md:h-full md:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 mb-10">
+            {% assign newest = site.recipes | sort: "date", "last" | reverse %}
+            {% for post in newest limit:3 %}
               <a class="recipe w-3/4 md:w-auto flex-shrink-0 block snap-center md:hover:scale-105 md:hover:rotate-1 transition" href="{{ post.url | prepend: site.baseurl }}">
                 <canvas class="aspect-video w-full rounded-xl bg-gray-100 mb-1 bg-cover bg-center"{% for image in post.image %} style="background-image:url({{site.baseurl}}/images/{{ image }});"{% endfor %}>
                 </canvas>
@@ -19,23 +18,78 @@ layout: default
             {% endfor %}
           </div>
 
+          <div class="flex flex-wrap items-center justify-between gap-3 px-6 mb-3">
+            <h2 class="text-red-950 md:text-primary uppercase font-semibold">All Recipes <span class="text-orange-900/60 font-normal">({{ site.recipes.size }})</span></h2>
+            <label class="flex items-center gap-2 text-sm">
+              <span class="uppercase tracking-wide text-orange-900/70">Sort</span>
+              <select id="recipe-sort" class="rounded-lg bg-white ring-1 ring-orange-200 px-3 py-1.5 font-medium">
+                <option value="newest">Newest</option>
+                <option value="oldest">Oldest</option>
+                <option value="az">A–Z</option>
+                <option value="za">Z–A</option>
+                <option value="quickest">Quickest</option>
+                <option value="ingredients">Fewest ingredients</option>
+                <option value="calories">Lowest calories</option>
+                <option value="protein">Most protein</option>
+              </select>
+            </label>
+          </div>
 
-          <div class="grid px-6 h-full grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
-
-
-            {% assign sorted = site.recipes | sort: "date", "last" | reverse %}
-              {% for post in sorted offset:3 %}
-                <a class="recipe md:hover:scale-105 md:hover:rotate-1 transition" href="{{ post.url | prepend: site.baseurl }}">
-                    <canvas class="aspect-video w-full rounded-xl bg-gray-100 mb-1 bg-cover bg-center"{% for image in post.image %} style="background-image:url({{site.baseurl}}/images/{{ image }});"{% endfor %}
-                    >
-                    </canvas>
-                    <h1 class="font-semibold leading-tight">{{ post.title }}</h1>
-                </a>
+          <div id="recipe-grid" class="grid px-6 h-full grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+            {% for post in newest %}
+              {%- assign prep = post.prepTime | plus: 0 -%}{%- assign cook = post.cookTime | plus: 0 -%}{%- assign rest = post.restTime | plus: 0 -%}
+              {%- if post.totalTime -%}{%- assign total = post.totalTime | plus: 0 -%}{%- else -%}{%- assign total = prep | plus: cook | plus: rest -%}{%- endif -%}
+              {%- assign ningr = 0 -%}{%- for i in post.ingredients -%}{%- assign l = i | append: "" | slice: 0, 2 -%}{%- unless l == "# " or l == "##" -%}{%- assign ningr = ningr | plus: 1 -%}{%- endunless -%}{%- endfor -%}
+              <a class="recipe md:hover:scale-105 md:hover:rotate-1 transition"
+                 href="{{ post.url | prepend: site.baseurl }}"
+                 data-title="{{ post.title | downcase | escape }}"
+                 data-date="{{ post.date | date: '%Y%m%d' }}"
+                 data-total="{% if total > 0 %}{{ total }}{% endif %}"
+                 data-ingredients="{% if ningr > 0 %}{{ ningr }}{% endif %}"
+                 data-calories="{{ post.nutrition.calories }}"
+                 data-protein="{{ post.nutrition.proteinContent }}">
+                  <canvas class="aspect-video w-full rounded-xl bg-gray-100 mb-1 bg-cover bg-center"{% for image in post.image %} style="background-image:url({{site.baseurl}}/images/{{ image }});"{% endfor %}></canvas>
+                  <h1 class="font-semibold leading-tight">{{ post.title }}</h1>
+                  <p class="text-sm text-orange-900/70">{% if total > 0 %}{% include duration.html minutes=total %}{% endif %}{% if total > 0 and post.nutrition.calories %} · {% endif %}{% if post.nutrition.calories %}{{ post.nutrition.calories }} kcal{% endif %}</p>
+              </a>
             {% endfor %}
-               
-            
           </div>
       </div>
 
   </div>
 
+<script>
+  (function () {
+    const grid = document.getElementById("recipe-grid");
+    const select = document.getElementById("recipe-sort");
+    const cards = Array.from(grid.children);
+    const num = (el, key) => { const v = parseFloat(el.dataset[key]); return isNaN(v) ? null : v; };
+    // Missing values always sort last, whatever the direction.
+    const byNum = (key, dir) => (a, b) => {
+      const x = num(a, key), y = num(b, key);
+      if (x === null && y === null) return 0;
+      if (x === null) return 1;
+      if (y === null) return -1;
+      return dir * (x - y);
+    };
+    const byTitle = dir => (a, b) => dir * a.dataset.title.localeCompare(b.dataset.title);
+    const sorts = {
+      newest: byNum("date", -1),
+      oldest: byNum("date", 1),
+      az: byTitle(1),
+      za: byTitle(-1),
+      quickest: byNum("total", 1),
+      ingredients: byNum("ingredients", 1),
+      calories: byNum("calories", 1),
+      protein: byNum("protein", -1),
+    };
+    function apply(name) {
+      const cmp = sorts[name] || sorts.newest;
+      cards.slice().sort((a, b) => cmp(a, b) || byTitle(1)(a, b)).forEach(c => grid.appendChild(c));
+    }
+    const saved = localStorage.getItem("recipe-sort");
+    if (saved && sorts[saved]) select.value = saved;
+    apply(select.value);
+    select.addEventListener("change", () => { localStorage.setItem("recipe-sort", select.value); apply(select.value); });
+  })();
+</script>

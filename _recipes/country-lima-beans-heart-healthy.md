@@ -1,19 +1,30 @@
 ---
 layout: recipe
 title: Country Lima Beans - Heart Healthy
+date: 2026-06-03
 image: country-lima-beans.webp
-tags: [beans, side, heart-healthy, vegan]
+tags: [beans, lima-beans, heart-healthy]
+categories: [Side]
+cuisine: Southern
+diet: [Vegetarian, Vegan, Low Sodium]
+yield: 7 servings
+prepTime: 15
+restTime: 480
+restLabel: Soak
+cookTime: 165
 
 nutrition:
-  servingSize: 1 bowl
-  calories: 255
-  proteinContent: 17.2
-  carbohydrateContent: 26
-  fiberContent: 20.2
-  fatContent: 3.8
-  saturatedFatContent: 0.5
-  sodiumContent: 206
+  servingSize: 1 cup
+  estimated: true
+  calories: 263
+  fatContent: 3.7
+  saturatedFatContent: 0.6
   cholesterolContent: 0
+  sodiumContent: 190
+  carbohydrateContent: 45
+  fiberContent: 13.6
+  sugarContent: 7
+  proteinContent: 14.8
 
 ingredients:
 - 1 lbs dried lima beans

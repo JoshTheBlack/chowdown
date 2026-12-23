@@ -1,9 +1,27 @@
 ---
-
 layout: recipe
 title: The Best Homemade Cornbread
+date: 2026-06-03
 image: cornbread.jpg
-tags: [cornbread, american, skillet, baked]
+tags: [cornbread, skillet, baked]
+categories: [Side, Bread]
+cuisine: American
+diet: [Vegetarian]
+yield: 8 servings
+prepTime: 10
+cookTime: 25
+nutrition:
+  servingSize: 1/8 of the pan
+  estimated: true
+  calories: 285
+  fatContent: 10.7
+  saturatedFatContent: 1.6
+  cholesterolContent: 26
+  sodiumContent: 520
+  carbohydrateContent: 42
+  fiberContent: 1.5
+  sugarContent: 18
+  proteinContent: 4.6
 
 ingredients:
 - 1 cup All-Purpose Flour

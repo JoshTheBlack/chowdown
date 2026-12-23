@@ -1,20 +1,38 @@
 ---
-
 layout: recipe
 title: "Marinara Sauce"
+date: 2026-06-03
 image: marinara.png
-tags: [sauces]
+tags: [sauce, tomato, italian]
+categories: [Sauce]
+cuisine: Italian
+diet: [Vegetarian, Vegan]
+yield: about 3 cups
+prepTime: 10
+cookTime: 40
+nutrition:
+  servingSize: 1/2 cup
+  estimated: true
+  calories: 95
+  fatContent: 4.7
+  saturatedFatContent: 0.6
+  cholesterolContent: 0
+  sodiumContent: 110
+  carbohydrateContent: 11
+  fiberContent: 1.8
+  sugarContent: 7.5
+  proteinContent: 1.7
 
 ingredients:
 - 1 small Yellow Onion
 - 3 clove Garlic
-- 1 can San Marzano Whole Tomatos
+- 1 (28 oz) can San Marzano whole tomatoes
 - 2 tablespoons Tomato Paste
 - 2 tablespoons Balsamic Vinegar
 - 0.5 teaspoons Red Pepper Flakes
 - 1 tablespoons Dried Oregano
 - 1 tablespoons Sugar
-- oil
+- 2 tablespoons olive oil
 
 directions:
 - Soften onions in oil.

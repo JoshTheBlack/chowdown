@@ -1,9 +1,28 @@
 ---
-
 layout: recipe
 title: Country Lima Beans
+date: 2026-06-03
 image: country-lima-beans.webp
-tags: [beans, side]
+tags: [beans, lima-beans, bacon, make-ahead]
+categories: [Side]
+cuisine: Southern
+yield: 7 servings
+prepTime: 15
+restTime: 480
+restLabel: Soak
+cookTime: 165
+nutrition:
+  servingSize: 1 cup
+  estimated: true
+  calories: 280
+  fatContent: 5.4
+  saturatedFatContent: 2.7
+  cholesterolContent: 13
+  sodiumContent: 430
+  carbohydrateContent: 45
+  fiberContent: 13
+  sugarContent: 7
+  proteinContent: 14.7
 
 ingredients:
 - 1 lbs dried lima beans
@@ -32,4 +51,4 @@ directions:
 
 ---
 
-Humble ingredients and modest components create a flavorful, satisfying dish. Oven cooking works well and makes preparation a snap. Serve as a side with roast beef, pork, or chicken; or you can even enjoy this as a main dish with a side salad.  
+Humble ingredients and modest components create a flavorful, satisfying dish. Oven cooking works well and makes preparation a snap. Serve as a side with roast beef, pork, or chicken; or you can even enjoy this as a main dish with a side salad.

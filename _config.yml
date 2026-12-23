@@ -17,11 +17,11 @@ permalink: /:title:output_ext
 
 collections:
   components:
-    output: true
+    output: false   # folded into recipes 2026-12-23; layout still supports them
   recipes:
     output: true
 
-exclude: ['Gemfile', 'Gemfile.lock', 'Rakefile', 'README.md', 'readme.md', 'LICENSE', 'Dockerfile', 'docker', '.github', '.dockerignore']
+exclude: ['scripts', 'Gemfile', 'Gemfile.lock', 'Rakefile', 'README.md', 'readme.md', 'LICENSE', 'Dockerfile', 'docker', '.github', '.dockerignore']
 
 translation:
   en:

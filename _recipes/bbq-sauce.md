@@ -1,13 +1,35 @@
 ---
-
 layout: recipe
 title: The Best BBQ Sauce You'll Ever Make
+date: 2026-06-03
 image: bbq-sauce.jpg
-tags: [bbq, sauce]
+tags: [bbq, sauce, make-ahead]
+categories: [Sauce]
+cuisine: American
+source:
+  name: Shotgun Red
+  url: https://www.youtube.com/watch?v=JTTCYGcqna0
+yield: about 5 cups
+prepTime: 15
+cookTime: 90
+restTime: 4320
+restLabel: Chill
+nutrition:
+  servingSize: 2 tablespoons
+  estimated: true
+  calories: 54
+  fatContent: 0.1
+  saturatedFatContent: 0
+  cholesterolContent: 1
+  sodiumContent: 160
+  carbohydrateContent: 13.5
+  fiberContent: 0.2
+  sugarContent: 12
+  proteinContent: 0.3
 
 ingredients:
 - 2 cups Hunts Ketchup
-- 1 can Rotel
+- 1 can mild Rotel, drained
 - 3 pcs anchovies
 - 1⁄2 cup Molasses
 - 1⁄2 cup brown sugar
@@ -33,4 +55,4 @@ directions:
 
 ---
 
-This is absolutely the most delicious, complex BBQ sauce you will ever find.  Courtesy of [Shotgun Red](https://www.youtube.com/watch?v=JTTCYGcqna0).
+This is absolutely the most delicious, complex BBQ sauce you will ever find.

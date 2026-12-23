@@ -1,14 +1,34 @@
 ---
-
 layout: recipe
 title: BBQ Chicken Skewers
+date: 2026-06-03
 image: bbq-chicken-skewers.png
 tags: [bbq, chicken, skewers, grill]
+categories: [Main]
+cuisine: American
+source:
+  name: Sam The Cooking Guy
+  url: https://www.youtube.com/watch?v=bofQbiUPKXA
+yield: 6 servings
+prepTime: 20
+cookTime: 15
+nutrition:
+  servingSize: 1/6 of the skewers
+  estimated: true
+  calories: 350
+  fatContent: 9.5
+  saturatedFatContent: 2.7
+  cholesterolContent: 143
+  sodiumContent: 800
+  carbohydrateContent: 21
+  fiberContent: 0.5
+  sugarContent: 18
+  proteinContent: 40
 
 ingredients:
 - 2 lbs Chicken Breast
 - 6 slices thick bacon
-- 1.5 cups [bbq sauce](https://recipes.joshtheblack.com/recipes/bbq-sauce.html)
+- 1.5 cups [BBQ sauce](/recipes/bbq-sauce)
 - 1/3 cup bourbon
 - 3 tablespoons dark brown sugar
 - 2 tablespoons sriracha
@@ -30,5 +50,5 @@ directions:
 
 ---
 
-Quick and simple delicious chicken skewers, courtesy of [STCG](https://www.youtube.com/watch?v=bofQbiUPKXA).
-Goes great with the [Vegetable Skewers](https://recipes.joshtheblack.com/recipes/vegetable-skewers.html)!
+Quick and simple delicious chicken skewers.
+Goes great with the [Vegetable Skewers](/recipes/vegetable-skewers)!

@@ -1,15 +1,36 @@
 ---
-
 layout: recipe
 title: Brown Butter Chocolate Chip Cookies
+date: 2026-06-03
 image: chocolate-chip-cookies.jpg
 tags: [dessert, cookies, chocolate, brown-butter]
+categories: [Dessert]
+cuisine: American
+diet: [Vegetarian]
+yield: about 24 cookies
+prepTime: 30
+restTime: 60
+restLabel: Chill
+cookTime: 15
+nutrition:
+  servingSize: 1 cookie
+  estimated: true
+  calories: 250
+  fatContent: 13.3
+  saturatedFatContent: 8
+  cholesterolContent: 36
+  sodiumContent: 177
+  carbohydrateContent: 31
+  fiberContent: 1.4
+  sugarContent: 18
+  proteinContent: 3
 
 ingredients:
 - 1 cup (226g) unsalted Butter
 - 85g white sugar
 - 255g brown sugar
-- 322g flour
+- 322g all-purpose flour
+- 2 large eggs, cold
 - 9g kosher salt
 - 1/2 tsp baking soda
 - 3/4 tsp cinnamon

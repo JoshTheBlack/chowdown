@@ -1,9 +1,31 @@
 ---
-
 layout: recipe
 title: Gochujang Chicken Egg-noodle Bake
+date: 2026-06-03
 image: gochujang-chicken-noodle-bake.webp
-tags: [chicken, main]
+tags: [chicken, gochujang, rice-noodles, korean, casserole]
+categories: [Main]
+cuisine: Korean
+source:
+  name: Chef John, Allrecipes
+  url: https://www.allrecipes.com/korean-spicy-chicken-rice-noodle-bake-recipe-8609497
+yield: 4 servings
+prepTime: 20
+restTime: 60
+restLabel: Marinate
+cookTime: 35
+nutrition:
+  servingSize: 1/4 of the recipe
+  estimated: true
+  calories: 645
+  fatContent: 22
+  saturatedFatContent: 4.5
+  cholesterolContent: 200
+  sodiumContent: 1575
+  carbohydrateContent: 59
+  fiberContent: 3
+  sugarContent: 9
+  proteinContent: 45
 
 ingredients:
 - 1 tablespoon finely minced fresh ginger
@@ -24,7 +46,7 @@ ingredients:
 - 2 tablespoons toasted sesame seeds for garnish (optional)
 
 directions:
-- Add 1 tbsp finely minced fresh ginger and 4 cloves mincedgarlic to a mixing bowl
+- Add 1 tbsp finely minced fresh ginger and 4 cloves minced garlic to a mixing bowl
 - Pour over 1/4 cup rice vinegar
 - Let sit for 30 seconds to allow ginger to mellow
 - Whisk in 2 tbsp light soy sauce, 1 tsp kosher salt, 1 tbsp brown sugar, 1/4 cup ketchup, 1 teaspoon sesame oil, and 2 tbsp gochujang
