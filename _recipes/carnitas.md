@@ -6,6 +6,9 @@ image: no-waste-carnitas.jpg
 tags: [carnitas, pork, tacos, salsa-verde]
 categories: [Main]
 cuisine: Mexican
+source:
+  name: "J. Kenji López-Alt, Serious Eats"
+  url: https://www.seriouseats.com/no-waste-tacos-de-carnitas-with-salsa-verde-recipe
 yield: 12 tacos (6 servings)
 prepTime: 30
 cookTime: 255

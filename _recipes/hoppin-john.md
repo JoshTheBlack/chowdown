@@ -6,6 +6,9 @@ image: southern-black-eyed-peas.jpg
 tags: [southern, black-eyed-peas, spicy, andouille, collards, new-years]
 categories: [Main]
 cuisine: Southern
+source:
+  name: "African Bites"
+  url: https://www.africanbites.com/black-eyed-peas-recipe/
 yield: 8 servings
 prepTime: 20
 restTime: 180

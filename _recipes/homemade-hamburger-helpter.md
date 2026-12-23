@@ -3,9 +3,13 @@ layout: recipe
 title: Homemade Hamburger Helper
 date: 2026-06-03
 image: hamburger-helper.jpg
+imagecredit: https://www.wellplated.com/homemade-hamburger-helper/
 tags: [ground-beef, pasta, one-pot, cheese]
 categories: [Main]
 cuisine: American
+source:
+  name: "Well Plated by Erin"
+  url: https://www.wellplated.com/homemade-hamburger-helper/
 yield: 6 servings
 prepTime: 15
 cookTime: 30

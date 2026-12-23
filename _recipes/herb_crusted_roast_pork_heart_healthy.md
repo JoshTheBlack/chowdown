@@ -3,9 +3,13 @@ layout: recipe
 title: Herb-Crusted Pork Roast - Heart Healthy
 date: 2026-06-03
 image: herb_crusted_pork_roast.jpg
+imagecredit: https://www.cooksillustrated.com/recipes/3322-herb-crusted-pork-roast
 tags: [pork, roast, herbs, crust, heart-healthy, low-sodium]
 categories: [Main]
 cuisine: American
+source:
+  name: "Adapted from Cook's Illustrated"
+  url: https://www.cooksillustrated.com/recipes/3322-herb-crusted-pork-roast
 diet: [Low Sodium]
 yield: 6 servings
 prepTime: 30

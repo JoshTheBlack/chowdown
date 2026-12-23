@@ -3,9 +3,13 @@ layout: recipe
 title: "Jerk Chicken & Rice"
 date: 2026-06-03
 image: jerk-chicken-and-rice.png
+imagecredit: https://www.thecookingguy.com/recipes/jerk-chicken-rice
 tags: [caribbean, chicken, one-pan, jerk, rice, spicy]
 categories: [Main]
 cuisine: Jamaican
+source:
+  name: "Sam The Cooking Guy"
+  url: https://www.thecookingguy.com/recipes/jerk-chicken-rice
 yield: 4 servings
 prepTime: 25
 cookTime: 75

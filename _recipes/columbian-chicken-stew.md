@@ -6,6 +6,9 @@ image: columbian-chicken-stew.jpg
 tags: [stew, chicken, potatoes, instant-pot, pressure-cooker]
 categories: [Main]
 cuisine: Colombian
+source:
+  name: "J. Kenji López-Alt, Serious Eats"
+  url: https://www.seriouseats.com/colombian-chicken-stew-with-potatoes-tomato-onion-recipe
 yield: 6 servings
 prepTime: 20
 cookTime: 45

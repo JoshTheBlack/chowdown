@@ -6,6 +6,9 @@ image: cowboy-casserole.jpg
 tags: [casserole, ground-beef, bacon, hash-browns, one-pot]
 categories: [Main]
 cuisine: American
+source:
+  name: "The Feedfeed (@thefarmstyle)"
+  url: https://thefeedfeed.com/thefarmstyle/cowboy-casserole
 yield: 6 servings
 prepTime: 15
 cookTime: 30

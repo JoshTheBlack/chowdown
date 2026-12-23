@@ -3,6 +3,7 @@ layout: recipe
 title: BBQ Chicken Skewers
 date: 2026-06-03
 image: bbq-chicken-skewers.png
+imagecredit: https://www.youtube.com/watch?v=bofQbiUPKXA
 tags: [bbq, chicken, skewers, grill]
 categories: [Main]
 cuisine: American

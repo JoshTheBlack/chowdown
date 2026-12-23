@@ -3,9 +3,13 @@ layout: recipe
 title: Goan Pork Vindaloo
 date: 2026-06-03
 image: goan-pork-vindaloo.jpg
+imagecredit: https://www.americastestkitchen.com/recipes/12579-goan-pork-vindaloo
 tags: [pork, curry, indian, make-ahead]
 categories: [Main]
 cuisine: Indian
+source:
+  name: "America's Test Kitchen"
+  url: https://www.americastestkitchen.com/recipes/12579-goan-pork-vindaloo
 yield: 6 servings
 prepTime: 20
 cookTime: 100

@@ -3,9 +3,13 @@ layout: recipe
 title: Shrimp and Okra Stew
 date: 2026-06-03
 image: shrimp-and-okra-stew.png
+imagecredit: https://www.cookscountry.com/recipes/14026-okra-and-shrimp-stew
 tags: [stew, shrimp, okra, andouille, ham-hock, make-ahead]
 categories: [Main]
 cuisine: Southern
+source:
+  name: "Cook's Country"
+  url: https://www.cookscountry.com/recipes/14026-okra-and-shrimp-stew
 yield: 6 servings
 prepTime: 20
 cookTime: 255

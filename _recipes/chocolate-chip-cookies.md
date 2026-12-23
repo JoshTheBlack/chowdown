@@ -6,6 +6,9 @@ image: chocolate-chip-cookies.jpg
 tags: [dessert, cookies, chocolate, brown-butter]
 categories: [Dessert]
 cuisine: American
+source:
+  name: "Basics with Babish"
+  url: https://www.youtube.com/watch?v=ylxzfecackM
 diet: [Vegetarian]
 yield: about 24 cookies
 prepTime: 30

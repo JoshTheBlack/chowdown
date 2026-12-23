@@ -6,6 +6,9 @@ image: chana_masala.jpg
 tags: [stew, chickpeas, indian, vegetarian]
 categories: [Main]
 cuisine: Indian
+source:
+  name: "America's Test Kitchen"
+  url: https://www.americastestkitchen.com/recipes/13153-chana-masala
 diet: [Vegetarian, Vegan]
 yield: 4 servings
 prepTime: 20

@@ -6,6 +6,9 @@ image: cornbread.jpg
 tags: [cornbread, skillet, baked]
 categories: [Side, Bread]
 cuisine: American
+source:
+  name: "Bless This Mess"
+  url: https://www.blessthismessplease.com/the-best-cornbread-recipe/
 diet: [Vegetarian]
 yield: 8 servings
 prepTime: 10

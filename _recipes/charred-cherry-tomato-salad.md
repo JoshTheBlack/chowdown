@@ -3,9 +3,13 @@ layout: recipe
 title: "Charred Cherry Tomato Salad"
 date: 2026-06-03
 image: charrred-cherry-tomato-salad.webp
+imagecredit: https://www.cookscountry.com/recipes/14944-charred-cherry-tomatoes-with-bell-peppers-and-mozzarella
 tags: [salad, tomatoes, mozzarella, summer]
 categories: [Side, Salad]
 cuisine: Mediterranean
+source:
+  name: "Cook's Country"
+  url: https://www.cookscountry.com/recipes/14944-charred-cherry-tomatoes-with-bell-peppers-and-mozzarella
 yield: 4 servings
 prepTime: 20
 cookTime: 15

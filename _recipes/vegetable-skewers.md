@@ -6,6 +6,9 @@ image: vegetable-skewers.webp
 tags: [vegetables, grilled, skewers, marinade]
 categories: [Side]
 cuisine: American
+source:
+  name: "Sam The Cooking Guy"
+  url: https://www.thecookingguy.com
 yield: 6 servings
 prepTime: 25
 restTime: 60

@@ -6,6 +6,9 @@ image: coca-cola-chicken.jpg
 tags: [chicken, bbq, braised]
 categories: [Main]
 cuisine: American
+source:
+  name: "Sam The Cooking Guy"
+  url: https://www.thecookingguy.com
 yield: 4 servings
 prepTime: 15
 cookTime: 90
