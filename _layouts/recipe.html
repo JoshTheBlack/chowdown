@@ -87,7 +87,11 @@ layout: default
       <h2 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].directions }}</h2>
       <ul itemprop="recipeInstructions" class="flex flex-col gap-3 mb-8">
         {% for direction in page.directions %}
+        {% assign lead = direction | slice: 0, 3 %}{% if lead == '## ' %}
+        <li class="recipe-section uppercase text-primary font-semibold [&:not(:first-child)]:mt-4">{{ direction | remove_first: '## ' }}</li>
+        {% else %}
         <li class="flex gap-3 items-start text-lg leading-loose">{{ direction | markdownify }}</li>
+        {% endif %}
         {% endfor %}
       </ul>
     </div>
@@ -133,7 +137,11 @@ layout: default
       <h2 class="uppercase text-primary font-semibold mb-2">{{ site.translation[site.language].directions }}</h2>
         <ul itemprop="instructions" class="flex flex-col gap-3 mb-8">
         {% for item in recipe.directions %}
+        {% assign lead = item | slice: 0, 3 %}{% if lead == '## ' %}
+        <li class="recipe-section uppercase text-primary font-semibold [&:not(:first-child)]:mt-4">{{ item | remove_first: '## ' }}</li>
+        {% else %}
         <li class="flex gap-3 items-start">{{ item | markdownify }}</li>
+        {% endif %}
         {% endfor %}
       </ul>
 
@@ -174,7 +182,7 @@ layout: default
   const container = document.querySelector(".post-content");
 
   // Select all list items in the unordered list
-  document.querySelectorAll("ul li").forEach(function(li) {
+  document.querySelectorAll("ul li:not(.recipe-section)").forEach(function(li) {
     // Append a checkbox input to each list item
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";

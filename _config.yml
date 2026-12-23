@@ -1,13 +1,13 @@
 # Site settings
 title: Chowdown
-email: your-email@domain.com
+email: ""
 description: The plain text recipe database for hackers
-baseurl: "https://chowdown.io"
+baseurl: ""
 language: "en"
 lang_direction: "ltr"
 color: "#F53200"
-twitter_username: clarklab
-github_username:  clarklab
+twitter_username: joshtheblack
+github_username:  joshtheblack
 
 # Build settings
 markdown: kramdown
@@ -20,7 +20,7 @@ collections:
   recipes:
     output: true
 
-exclude: ['Gemfile', 'Gemfile.lock', 'Rakefile', 'README.md']
+exclude: ['Gemfile', 'Gemfile.lock', 'Rakefile', 'README.md', 'readme.md', 'LICENSE', 'Dockerfile', 'docker', '.github', '.dockerignore']
 
 translation:
   en:
@@ -31,7 +31,6 @@ translation:
     nutritional_information: "Nutritional Information"
     component_based: 'This is a <strong class="blue">component-based recipe</strong>.'
     search: "Search"
-    blog: "Blog"
     subscribe: "Subscribe"
   de:
     components: "Komponenten"
@@ -41,5 +40,4 @@ translation:
     nutritional_information: "Nährwertangaben"
     component_based: 'Dieses Rezept besteht aus <strong class="blue">mehreren Komponenten</strong>.'
     search: "Suche"
-    blog: "Blog"
     subscribe: "Abonnieren"
