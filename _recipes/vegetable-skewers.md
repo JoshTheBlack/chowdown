@@ -7,8 +7,8 @@ tags: [vegetables, grilled, skewers, marinade]
 categories: [Side]
 cuisine: American
 source:
-  name: "Sam The Cooking Guy"
-  url: https://www.thecookingguy.com
+  name: "Basics with Babish (Grilling)"
+  url: https://www.youtube.com/watch?v=u0feM_2mLvo
 yield: 6 servings
 prepTime: 25
 restTime: 60
